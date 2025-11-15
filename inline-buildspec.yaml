@@ -1,0 +1,21 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: 22
+    commands:
+      # Install your CDK app's dependencies
+      - npm ci
+      # Make your shared scripts (if any) executable
+      # - chmod +x ./scripts/*.sh
+
+  build:
+    commands:
+      - |
+        set +x
+        env | sort
+
+cache:
+  paths:
+    - 'node_modules/**/*'

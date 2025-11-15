@@ -1,0 +1,24 @@
+{
+    "name": "codebuild-bug-pipeline",
+    "version": "0.1.0",
+    "bin": {
+        "codebuild-bug-pipeline": "bin/codebuild-bug-pipeline.js"
+    },
+    "scripts": {
+        "build": "tsc",
+        "watch": "tsc -w",
+        "cdk": "cdk"
+    },
+    "devDependencies": {
+        "@types/node": "24.10.1",
+        "@types/shell-escape": "^0.2.3",
+        "aws-cdk": "^2.1031.2",
+        "ts-node": "^10.9.2",
+        "typescript": "~5.9.3"
+    },
+    "dependencies": {
+        "aws-cdk-lib": "^2.224.0",
+        "constructs": "^10.4.3",
+        "source-map-support": "^0.5.21"
+    }
+}
